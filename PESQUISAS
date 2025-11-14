@@ -1,0 +1,228 @@
+                                                                    PESQUISAS 
+Ubuntu Linux 22.04 é uma versão do sistema operacional Ubuntu, lançada em abril de 2022.
+
+✅ O que é?
+
+Ubuntu 22.04 (chamado Jammy Jellyfish) é uma distribuição Linux, gratuita e de código aberto, baseada no Debian. Ele funciona como alternativa ao Windows e macOS.
+
+⭐ Principais características
+
+Gratuito e sempre atualizado
+
+Interface gráfica moderna (GNOME 42)
+
+Muito estável (versão LTS – Long Term Support), com suporte até 2027 ou 2032 (pago)
+
+Ideal tanto para uso pessoal quanto para servidores
+
+Grande compatibilidade com programas e hardware
+
+📦 Programas e recursos incluídos
+
+Navegador Firefox (versão Snap)
+
+LibreOffice
+
+Terminal e ferramentas de desenvolvimento
+
+Suporte a drivers proprietários (NVIDIA, Wi-Fi, etc.)
+
+🖥️ Requisitos de sistema
+
+2 GB RAM (mínimo), 4 GB recomendado
+
+25 GB de armazenamento
+
+Processador dual-core
+
+🤔 Para que serve?
+
+Uso diário (internet, vídeos, documentos)
+
+Programação
+
+Servidores
+
+Computadores mais antigos ou fracos
+
+Segurança e privacidade.
+
+Manjaro
+
+Manjaro Linux Desktop 25.10 é uma versão do sistema operacional Manjaro, uma distribuição Linux moderna, rápida e fácil de usar, baseada no Arch Linux.
+
+✅ O que é Manjaro Linux?
+
+Manjaro é um sistema operacional Linux que busca oferecer a potência e flexibilidade do Arch Linux, mas de forma mais simples, estável e amigável para iniciantes.
+
+🖥️ O que significa “Manjaro Linux Desktop 25.10”?
+
+25.10 provavelmente indica a versão lançada em 2025, mês 10 (outubro).
+
+“Desktop” refere-se à edição com interface gráfica (ex.: KDE Plasma, GNOME ou XFCE).
+
+
+✅ O que é o DistroSea?
+
+DistroSea é uma plataforma online que permite experimentar diferentes distribuições Linux diretamente no navegador, sem precisar instalar nada no seu computador.
+Em outras palavras: você escolhe uma distro, abre em uma aba do navegador e interage como se estivesse usando no seu PC, mas o sistema roda em um servidor remoto e é transmitido para você.
+
+
+COMO INSTALAR AS DITRIBUIÇÕES GNU/LINUX
+ 
+✅ 1. Baixar a ISO da distribuição
+
+Vá ao site oficial da distro e baixe o arquivo .iso.
+
+Exemplos:
+
+Ubuntu: ubuntu.com
+
+Manjaro: manjaro.org
+
+Linux Mint: linuxmint.com
+
+Fedora: getfedora.org
+
+Debian: debian.org
+
+Sempre use o site oficial (evita vírus e versões alteradas).
+
+✅ 2. Criar um pendrive bootável
+
+Você precisa gravar a ISO em um pendrive (mínimo 8GB).
+Use um desses programas:
+
+🔹 Windows
+
+Rufus (mais usado)
+
+Balena Etcher
+
+Ventoy
+
+🔹 Linux
+
+Balena Etcher
+
+USB Creator (nas distros Ubuntu)
+
+Ventoy
+
+🔹 Usando o Rufus (exemplo)
+
+Abra o Rufus
+
+Escolha o pendrive
+
+Clique em Selecionar e escolha a ISO
+
+Mantenha tudo no padrão
+
+Clique Iniciar
+
+Depois do processo, seu pendrive estará pronto para instalar.
+
+✅ 3. Configurar o boot do computador
+
+Reinicie o PC e abra o menu de boot:
+
+F12 – Acer, Dell, Lenovo
+
+Esc – HP
+
+F2 / Del – Placas-mãe
+
+Escolha seu pendrive.
+
+Se não aparecer, entre na BIOS/UEFI e ative:
+
+Boot por USB
+
+Desativar Secure Boot (em algumas distros)
+
+✅ 4. Iniciar o sistema no modo “Live”
+
+Quase todas as distros oferecem um modo de teste:
+
+👉 "Try without installing" / "Experimentar sem instalar"
+
+Você já pode usar o Linux sem instalar, direto pelo pendrive.
+
+✅ 5. Iniciar o instalador
+
+No desktop da distro, clique em:
+
+Install Ubuntu
+
+Install Manjaro
+
+Install Linux Mint
+
+etc.
+
+✅ 6. Seguir as etapas da instalação
+
+Todas as distros pedem as mesmas coisas:
+
+🔹 Idioma
+🔹 Layout do teclado
+🔹 Conexão à Internet (opcional)
+🔹 Tipo de instalação
+
+Aqui existem duas opções:
+
+⭐ A) Apagar tudo e instalar Linux
+
+Apaga Windows e todos os dados.
+
+⭐ B) Instalar Linux ao lado do Windows (Dual Boot)
+
+Os dois sistemas ficam juntos.
+
+⭐ C) Instalação personalizada
+
+Usuários avançados.
+
+✅ 7. Escolher o disco
+
+Selecione o HD/SSD onde será instalado.
+Se usar dual boot, escolha a opção Instalar ao lado do Windows.
+
+✅ 8. Criar o usuário
+
+Nome
+
+Nome do PC
+
+Senha
+
+Opção de login automático (se quiser)
+
+✅ 9. Instalar
+
+A instalação leva de 5 a 20 minutos, dependendo da distro.
+
+Quando terminar, clique:
+
+👉 Reiniciar agora
+
+Retire o pendrive quando o sistema pedir.
+
+🎉 10. Instalação concluída
+
+Pronto! O GNU/Linux está instalado.
+Agora é só atualizar o sistema e aproveitar.
+
+🔧 Se quiser, posso te ajudar com:
+
+✔ Qual distro é melhor para você
+✔ Como instalar dual boot com Windows
+✔ Como criar o pendrive no Windows ou Linux
+✔ Como resolver problemas de boot.
+
+
+
+
+
+
